@@ -9,7 +9,7 @@
 <br><br>
 </td>
     <td width="60%" valign="top" align="center">
-      <img src="https://placeholder.com" alt="Photo 1" width="100%" />
+      <img width="554" height="214" alt="image" src="https://github.com/user-attachments/assets/be9e3569-28d9-415f-b9e7-7f230c1d8be2" />
       <br /><br />
       <img src="https://placeholder.com" alt="Photo 2" width="100%" />
     </td>
