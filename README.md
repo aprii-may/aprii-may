@@ -1,14 +1,22 @@
-<img align="right" width="350" hspace="20" src="https://placeholder.com" alt="Photo 1" />
-<br clear="right" />
-<img align="right" width="350" hspace="20" src="https://placeholder.com" alt="Photo 2" />
+<table>
+  <tr>
+    <td width="60%" valign="top">
 
 ### Your Left-Side Heading
-Your text now has a clean **20-pixel gap** separating it from the photos on the right, preventing any bleeding or overlapping.
+Your text goes here. Because it is inside a table cell, it will **never bleed into your photos**, even on smaller screens or with code blocks and long bullet lists.
 
-* Bullet points also respect the spacing
-* Adjust `hspace="20"` to `30` or `40` if you want a wider gap
+* **Point 1:** Leave a blank line after `<td>` and before `</td>` so Markdown works.
+* **Point 2:** Adjust `width="60%"` and `width="40%"` to change the column sizes.
 
-<br clear="all" />
+</td>
+    <td width="40%" valign="top" align="center">
+      <img src="https://placeholder.com" alt="Photo 1" width="100%" />
+      <br /><br />
+      <img src="https://placeholder.com" alt="Photo 2" width="100%" />
+    </td>
+  </tr>
+</table>
+
 
 
 
