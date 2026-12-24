@@ -4,7 +4,7 @@
 
 ### Experience 🌱
 - Software developer for Shake, an mobile app to keep promises with friends in a fun and fast way
-- AI developer for Cair Collectives, researching and creating an agentic AI to match medical patients to clinical trials
+- AI developer at CAIR Collective, researching and creating an agentic AI to match medical patients to clinical trials
 - Student experience officer for QWER Hacks, developing hackathon themes and providing resources for attendees
 
 ### Interests 🌿
