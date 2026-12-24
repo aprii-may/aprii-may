@@ -6,7 +6,6 @@
 - f
 - f
 - f
-- f
 
 ### Interests 🌿
 - Running, dancing, tennis, pickleball 
