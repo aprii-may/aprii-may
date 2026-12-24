@@ -9,9 +9,9 @@
 <br><br>
 </td>
     <td width="60%" valign="top" align="center">
+      <br /><br />
       <img width="1177" height="736" alt="image" src="https://github.com/user-attachments/assets/62612cd0-ecdd-4a7b-9593-325c2744a0cc" />
       <br /><br />
-      <img src="https://placeholder.com" alt="Photo 2" width="100%" />
     </td>
   </tr>
 </table>
