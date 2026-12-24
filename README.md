@@ -1,15 +1,15 @@
-<img align="right" width="350" src="https://placeholder.com" alt="Photo 1" />
+<img align="right" width="350" hspace="20" src="https://placeholder.com" alt="Photo 1" />
 <br clear="right" />
-<img align="right" width="350" src="https://placeholder.com" alt="Photo 2" />
+<img align="right" width="350" hspace="20" src="https://placeholder.com" alt="Photo 2" />
 
 ### Your Left-Side Heading
-Everything you write here will stay cleanly on the **left side** of the page, while your photos stack vertically on the **right side** without any table lines or boxes.
+Your text now has a clean **20-pixel gap** separating it from the photos on the right, preventing any bleeding or overlapping.
 
-* **Point 1:** Put all your `<img>` tags at the very top of the section.
-* **Point 2:** Keep `<br clear="right" />` *between* the images so they stack vertically instead of sitting next to each other.
-* **Point 3:** Adjust `width="350"` to control how wide your photo column is.
+* Bullet points also respect the spacing
+* Adjust `hspace="20"` to `30` or `40` if you want a wider gap
 
 <br clear="all" />
+
 
 
 
