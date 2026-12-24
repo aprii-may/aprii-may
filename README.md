@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td width="60%" valign="top">
+    <td width="50%" valign="top">
 
 ### About Me 🌿
 - I'm an undergraduate student at UCLA studying mathematics and computer science!
