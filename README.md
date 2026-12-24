@@ -2,11 +2,10 @@
   <tr>
     <td width="60%" valign="top">
 
-### Your Left-Side Heading
-Your text goes here. Because it is inside a table cell, it will **never bleed into your photos**, even on smaller screens or with code blocks and long bullet lists.
-
-* **Point 1:** Leave a blank line after `<td>` and before `</td>` so Markdown works.
-* **Point 2:** Adjust `width="60%"` and `width="40%"` to change the column sizes.
+### About Me 🌿
+- I'm an undergraduate student at UCLA studying mathematics and computer science!
+- Currently, I'm exploring full-stack development, artificial intelligence and game development
+- Outside of studying, I like running, dancing, playing video games (Roblox horror games + Resident Evil), watching stuff (Ghibli Studio Movies + funny rabbit compilation reels) and eating good food :D
 
 </td>
     <td width="40%" valign="top" align="center">
