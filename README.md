@@ -1,17 +1,16 @@
-<div align="right">
-  <img src="https://placeholder.com" alt="Screenshot 1" width="350" />
-  <br />
-  <img src="https://placeholder.com" alt="Screenshot 2" width="350" />
-</div>
+<img align="right" width="350" src="https://placeholder.com" alt="Photo 1" />
+<br clear="right" />
+<img align="right" width="350" src="https://placeholder.com" alt="Photo 2" />
 
-### Project Name
-Here is your left-hand column of text. You can write paragraphs, add links, and use bullet points just like a table cell—with **no lines or boxes**.
+### Your Left-Side Heading
+Everything you write here will stay cleanly on the **left side** of the page, while your photos stack vertically on the **right side** without any table lines or boxes.
 
-* **Feature 1:** Works seamlessly with Markdown
-* **Feature 2:** Completely borderless
-* **Feature 3:** Stacks multiple images cleanly on the right
+* **Point 1:** Put all your `<img>` tags at the very top of the section.
+* **Point 2:** Keep `<br clear="right" />` *between* the images so they stack vertically instead of sitting next to each other.
+* **Point 3:** Adjust `width="350"` to control how wide your photo column is.
 
 <br clear="all" />
+
 
 
 
