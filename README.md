@@ -9,7 +9,7 @@
 
     </td>
     <td width="60%" valign="top" align="center">
-      <img width="735" height="485" alt="image" src="https://github.com/user-attachments/assets/3e9d0a24-dfa6-40a8-9d2f-f849a528ab5c" />
+      <img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/f3e08bf2-65ea-4e27-a21c-3dc2e5de8434" />
     </td>
   </tr>
 </table>
