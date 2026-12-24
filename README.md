@@ -1,3 +1,22 @@
+<table>
+  <tr>
+    <td width="60%" valign="top">
+
+### Project Overview
+Write your description here. Because there is an empty line above and below this text, **Markdown formatting** works normally inside this cell.
+
+* Feature one
+* Feature two
+* Feature three
+
+</td>
+    <td width="40%" align="center">
+      <img src="https://placeholder.com" alt="Project Screenshot" width="100%">
+    </td>
+  </tr>
+</table>
+
+
 <img width="830" height="150" alt="08704cc74cc80fade542602de55f76e7" src="https://github.com/user-attachments/assets/424a8dc1-daa0-496e-86ce-dfc361063cbf" />
 
 ### About Me 🌿
