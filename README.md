@@ -1,15 +1,4 @@
-<table>
-  <tr>
-    <td width="40%" valign="top">
-
 ### About Me 🌿
 - I'm an undergraduate student at UCLA studying mathematics and computer science!
 - Currently, I'm exploring full-stack development, artificial intelligence and game development
 - Outside of studying, I like running, dancing, playing video games (Roblox horror games + Resident Evil), watching funny rabbit compilation reels and eating good food :D
-
-    </td>
-    <td width="60%" valign="top" align="center">
-      <img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/f3e08bf2-65ea-4e27-a21c-3dc2e5de8434" />
-    </td>
-  </tr>
-</table>
