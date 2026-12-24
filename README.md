@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td width="40%" valign="top">
+    <td width="50%" valign="top">
 
 ### About Me 🌿
 - I'm an undergraduate student at UCLA studying mathematics and computer science!
@@ -8,7 +8,7 @@
 - Outside of studying, I like running, dancing, playing video games (Roblox horror games + Resident Evil), watching stuff (Ghibli Studio Movies + funny rabbit compilation reels) and eating good food :D
 <br><br>
 </td>
-    <td width="60%" valign="top" align="center">
+    <td width="50%" valign="top" align="center">
       <img src="https://placeholder.com" alt="Photo 1" width="100%" />
       <br /><br />
       <img src="https://placeholder.com" alt="Photo 2" width="100%" />
