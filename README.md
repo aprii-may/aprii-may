@@ -3,7 +3,7 @@
 - Currently, I'm exploring full-stack development, artificial intelligence and game development
 - f
 - f
-- f
+--- 
 
 ### Interests 🌿
 - Running, dancing, tennis, pickleball 
