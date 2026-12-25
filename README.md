@@ -10,7 +10,6 @@
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
-        <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
       </ul>
       <hr>
     </td>
