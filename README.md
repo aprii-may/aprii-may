@@ -5,7 +5,7 @@
       <ul>
         <li>I'm an undergrad student at UCLA studying mathematics + computer science!</li>
         <li>Currently, I'm exploring full-stack development + artificial intelligence</li>
-        <li>My interests are running, dancing, tennis, video games, + eating good food :D</li>
+        <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
       </ul>
     </td>
     <td width="35%" align="center" valign="middle">
