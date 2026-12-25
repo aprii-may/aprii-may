@@ -7,9 +7,9 @@
         <li>Currently, I'm exploring full-stack development + artificial intelligence</li>
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
         <br>
-        <li>Bachelor of Science - B.S. in Mathematics of Computation at UCLA </li></li>
-        <li>Master of Science - M.S. in Computer Science at Blank University </li>
-        <li>Previously interned at Blank Company</li>
+        <br>
+        <br>
+        <br>
       </ul>
       <hr>
     </td>
