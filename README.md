@@ -9,10 +9,14 @@
       </ul>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img width="372" height="456" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/f86bb8c6-03cf-418c-8cc5-ce87962dd532" />
+      <img width="372" height="407" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/93bd76c1-3c0c-4f7b-8345-5a26fca746a8" />
     </td>
   </tr>
 </table>
+
+<!-- This image is used if need more space
+<img width="372" height="456" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/f86bb8c6-03cf-418c-8cc5-ce87962dd532" />
+-->
 
 <!--
 ## About Me 🌼
