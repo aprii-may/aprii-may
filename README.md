@@ -3,9 +3,9 @@
     <td width="65%" valign="top">
       <h2>About Me 🌼</h2>
       <ul>
-        <li>I'm an undergraduate student at UCLA studying mathematics and computer science!</li>
-        <li>Currently, I'm exploring full-stack development, artificial intelligence and game development</li>
-        <li>My interests are running, dancing, tennis, video games, and eating good food :D</li>
+        <li>I'm an UCLA undergraduate student studying mathematics + computer science!</li>
+        <li>Currently, I'm exploring full-stack development + artificial intelligence</li>
+        <li>My interests are running, dancing, tennis, video games, + eating good food :D</li>
       </ul>
     </td>
     <td width="35%" align="center" valign="middle">
