@@ -6,7 +6,13 @@
         <li>I'm an undergrad student at UCLA studying mathematics + computer science!</li>
         <li>Currently, I'm exploring full-stack development + artificial intelligence</li>
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
+        <br>
+        <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
+        <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
+        <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
+        <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
       </ul>
+      <hr>
     </td>
     <td width="35%" align="center" valign="middle">
       <img width="372" height="407" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/93bd76c1-3c0c-4f7b-8345-5a26fca746a8" />
