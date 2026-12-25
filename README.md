@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="65%" valign="top">
-      <h3>About Me 🌼</h3>
+      <h2>About Me 🌼</h2>
       <ul>
         <li>I'm an undergraduate student at UCLA studying mathematics and computer science!</li>
         <li>Currently, I'm exploring full-stack development, artificial intelligence and game development</li>
