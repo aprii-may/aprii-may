@@ -1,9 +1,10 @@
 <table>
   <tr>
     <td width="65%" valign="top">
-      <h2>About Me 🌼</h2>
+      <hr>
       <hr>
       <ul>
+        <h2>About Me 🌼</h2>
         <li>I'm an undergrad student at UCLA studying mathematics + computer science!</li>
         <li>Currently, I'm exploring full-stack development + artificial intelligence</li>
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
