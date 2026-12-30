@@ -2,6 +2,7 @@
   <tr>
     <td width="65%" valign="top">
       <h2>About Me 🌼</h2>
+      <hr>
       <ul>
         <li>I'm an undergrad student at UCLA studying mathematics + computer science!</li>
         <li>Currently, I'm exploring full-stack development + artificial intelligence</li>
@@ -9,8 +10,8 @@
         <br>
         <br>
         <br>
-        <br>
       </ul>
+      <hr>
       <hr>
     </td>
     <td width="35%" align="center" valign="middle">
