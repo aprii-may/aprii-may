@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="100%" valign="top">
-      <img width="770" height="308" alt="Untitled design (13)" src="https://github.com/user-attachments/assets/9411d51d-6b10-433f-a1cc-8deaa9e03677" />
+      <img width="816" height="266" alt="Untitled design (14)" src="https://github.com/user-attachments/assets/73f9e4e0-cc92-4dd7-8cfb-9b50a2b029a1" />
 
   </tr>
 </table>
