@@ -9,7 +9,6 @@
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
         <br>
         <br>
-        <br>
       </ul>
       <hr>
       <hr>
