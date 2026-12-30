@@ -1,16 +1,20 @@
 <table>
   <tr>
+    <td width="100%" valign="top">
+      <img width="718" height="332" alt="Untitled design (12)" src="https://github.com/user-attachments/assets/d5f6142b-7b57-4d15-b73d-c3a2c8bd535b" />
+  </tr>
+</table>
+
+<!--
+<table>
+  <tr>
     <td width="65%" valign="top">
-      <hr>
-      <hr>
+      <h2>About Me 🌼</h2>
       <ul>
-        <h2>About Me 🌼</h2>
         <li>I'm an undergrad student at UCLA studying mathematics + computer science!</li>
         <li>Currently, I'm exploring full-stack development + artificial intelligence</li>
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
-        <br>
       </ul>
-      <hr>
       <hr>
     </td>
     <td width="35%" align="center" valign="middle">
