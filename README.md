@@ -8,7 +8,6 @@
         <li>Currently, I'm exploring full-stack development + artificial intelligence</li>
         <li>My interests are running, dancing, tennis, video games + eating good food :D</li>
         <br>
-        <br>
       </ul>
       <hr>
       <hr>
