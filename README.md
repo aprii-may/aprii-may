@@ -1,8 +1,7 @@
 <table>
   <tr>
     <td width="100%" valign="top">
-<img width="816" height="282" alt="Untitled design (15)" src="https://github.com/user-attachments/assets/15a2a2f2-4b8a-4c7d-bc98-78de2ef3b30e" />
-
+      <img width="816" height="282" alt="About Me 🌼" src="https://github.com/user-attachments/assets/e06bcd8e-27da-4345-8ea9-5520192d212d" />
   </tr>
 </table>
 
@@ -26,11 +25,6 @@
 
 <!-- This image is used if need more space
 <img width="372" height="456" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/f86bb8c6-03cf-418c-8cc5-ce87962dd532" />
-
-<!--
-<li>Bachelor of Science - B.S. in Mathematics of Computation at UCLA </li></li>
-<li>Master of Science - M.S. in Computer Science at Blank University </li>
-<li>Previously interned at Blank Company</li>
 
 <!--
 ## About Me 🌼
