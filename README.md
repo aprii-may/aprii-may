@@ -1,7 +1,8 @@
 <table>
   <tr>
     <td width="100%" valign="top">
-      <img width="816" height="282" alt="About Me 🌼" src="https://github.com/user-attachments/assets/e06bcd8e-27da-4345-8ea9-5520192d212d" />
+      <img width="1366" height="472" alt="About Me 🌼 (1)" src="https://github.com/user-attachments/assets/962e971c-3356-4879-bf30-c696ab4b4017" />
+
   </tr>
 </table>
 
